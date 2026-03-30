@@ -1,0 +1,340 @@
+/* BODY SECTION FOR TEMPLATE (MAY BE UNIQUE FOR EACH PAGE)*/
+#bodyWrapper {  
+    display: grid;
+    grid-template-columns: 25vh auto 25vh;
+
+    grid-column: 1 / 4;
+    grid-row: 2;
+
+    padding-right: 10vh;
+    padding-left: 10vh;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 60% auto;
+
+    grid-column: 2 / 3;
+
+    height: 100%;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+h2 {
+    margin-bottom: 2vh;
+}
+
+.current-section {
+    color: orange
+}
+
+select {
+    background: white;
+    border: solid 1px grey;
+}
+/* ------------------------------------ */
+
+.left-container {
+    display: grid;
+    grid-template-rows: 8vh min-content auto 10vh;
+
+    grid-column: 1 / 2;
+
+    padding: 3vh;
+
+    min-height: 100vh;
+    max-height: fit-content;
+
+    border: solid 1px blue;
+}
+.right-container {
+    display: grid;
+    grid-template-rows: min-content 10vh auto;
+
+    grid-column: 2 / 3;
+
+    padding: 2vh;
+
+    max-height: 100%;
+
+}
+/* ---------------------------------- */
+/* LEFT CONTAINER: USER INPUTS - INFORMATION PAGE */
+
+/* NAVIGATION SHIPPING PROCESS */
+.navigation-shipprocess {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: start;
+  
+  grid-row: 1;
+
+  width: 100%;
+}
+
+/* general input/form format */
+.shippingInputs {
+    padding: 2vh;
+    margin-bottom: 2vh;
+
+    width: 50%;
+
+}
+
+form {
+    display: flex;
+    column-gap: 2vh;
+    width: 100%;
+}
+
+.shippingInputs {
+    width: 100%;
+}
+/* ----------------------------- */
+/* CHECKOUT: INFORMATION PAGE */
+/* CONTACT SECTION*/
+
+.user-email-box {
+    display: flex; 
+    flex-direction: column;
+
+    margin-bottom: 5vh;
+
+    gap: 1vh;
+
+    grid-row: 2;
+}
+
+.email-checkbox {
+    margin-right: 1vh;
+}
+
+/* SHIPPING ADDRESS */
+.user-input-box{
+    display: flex;
+    flex-direction: column;
+
+    grid-row: 3;
+
+    width: 100%;
+}
+
+.return-or-continue-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    grid-row: 4;
+
+    height: 10vh;
+}
+/* ---------------------------------- */
+/* LEFT CONTAINER: USER INPUTS - SHIPPING PAGE */
+/* current shipping address box */
+.current-shipaddress-container {
+    display: flex;
+    flex-direction: column;
+
+    grid-row: 2;
+
+    padding: 2vh;
+    margin-bottom: 5vh;
+
+    height: fit-content;
+
+    border: solid 1px black;
+
+}
+
+.current-shipaddress-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin: 1vh;
+
+    height: 100%;
+}
+
+.current-shipaddress-label, .change-option {
+    display: flex;
+    align-items: center;
+
+    padding-left: 1vh;
+
+    width: 15vh;
+}
+
+.current-shipaddress-userinput {
+    display: flex;
+    align-items: center;
+    justify-content: start;
+
+    padding-left: 2vh;
+
+    width: 100%;
+}
+
+.change-option {
+    display: flex;
+    align-items: flex-start;
+
+    height: 100%;
+
+    color: rgb(255, 77, 0);
+    text-decoration: underline;
+}
+/* --- */
+/* shipping method box */
+
+.shippingmethod-container {
+    display: flex;
+    flex-direction: column;
+
+    grid-row: 3;
+
+    height: 20vh;
+}
+.shippingmethod-boxoutline {
+    border: solid 1px black;
+    padding: 2vh;
+}
+
+.shippingmethod-methodprice {
+    display: flex;
+    justify-content: space-between;
+}
+
+.shippingmethod-label {
+    padding-left: 2vh;
+}
+
+.shippingmethod-price {
+    text-align: right;
+    padding-right: 2vh;
+    width: fit-content;
+}
+
+#shippingmethod-date {
+    color: grey;
+}
+/* =========================================== */
+/* RIGHT CONTAINER: ADDED PRODUCTS*/
+
+.fixed-box {
+    width: 100%;
+    position: sticky;
+
+    top: 20vh;
+
+    border: solid 2px red;
+}
+
+/* ADDED PRODUCT ROWS */
+.product-rows-container {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    height: fit-content;
+    max-height: 40vh;
+
+    overflow: scroll;
+
+    border: solid 1px rgb(0, 255, 60);
+}
+
+img {
+    width: 10vh;
+    height: 12vh;
+}
+
+.product-row {
+    display: grid;
+    grid-template-columns: 10vh auto;
+
+    grid-row: 1;
+
+    margin-bottom: 1vh;
+
+    width: 100%;
+
+    border: solid 1px red;
+
+}
+
+.product-details{
+    display: flex;
+
+    width: 100%;
+
+    padding-left: 1vh;
+    padding-right: 1vh;
+
+    border: solid 1px blue;
+}
+
+.item-desc-sec {
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+}
+.item-price-sec {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+
+    width: 100%;
+}
+
+/* =========================================== */
+/* DISCOUNT SECTION */
+
+.discount-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+
+    grid-row: 2;
+
+    gap: 3vh;
+
+    width: 100%;
+}
+
+#applyButton{
+    width: 10vh;
+}
+
+#discount-input {
+    background-color: rgb(255, 251, 245);
+}
+
+/* =========================================== */
+/* CALCULATION SECTION */
+.calculation-section {
+    display: flex;
+    flex-direction: column;
+
+    grid-row: 3;
+}
+
+.calc-rows {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    margin-top: 1vh;
+    margin-bottom: 2vh;
+}
+
+.total-text {
+    font-weight: bold;
+    font-size: large;
+}

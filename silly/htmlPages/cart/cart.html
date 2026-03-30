@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Shopping Cart</title>
+    <link rel="icon" href="/images/rick.ico">
+    <link rel="stylesheet" href="/newOverallLayout.css">
+    <link rel="stylesheet" href="/css/cssLayouts/navLayout.css">
+    <link rel="stylesheet" href="/css/cart.css">
+</head>
+<body>
+    <div id="pageGrid">
+    <!--HEADER CONTAINER: LOGO + SHOPPING NAVIGATION BAR (LOC/CART)-->
+        <header id="headerBanner">
+            <!-- actual content of the hamburger menu -->
+            <div class="hideHamburgerMenu">
+                <div class="closeButtonContainer">
+                    <img class="closeButton" src="/images/rick.jpeg">
+                </div>
+
+                <!-- HOME SECTION -->
+                <h4>
+                    <a class="categories" href="/index.html">
+                        Home
+                        <img class="choice-icons" src="/images/rick.jpeg">
+                    </a>
+                </h4>         
+
+                <!-- SHOP SECTION -->
+                <div>
+                    <button class="dropdown-button">
+                    Shop
+                        <div class="icon-container">
+                            <span class="dropdown-icon">&blacktriangledown;</span>
+                        </div>
+                    </button>
+
+                    <div class="dropdown_content">
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopBrowseAll.html">
+                                Browse All
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopApparel.html">
+                                Apparel
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopAccessories.html">
+                                Accessories
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopStationery.html">
+                                Stationery
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopPlushToys.html">
+                                Plush Toy
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                    </div>
+                </div>
+
+                <!-- CONTACT US SECTION -->
+                <h4>
+                    <a class="categories" href="/htmlPages/contactsupport/OrderIPlaced.html">
+                        Contact Us
+                        <img class="choice-icons" src="/images/rick.jpeg">
+                    </a>
+                </h4>                    
+            </div>
+
+            <!-- icon display for hamburger menu -->
+            <nav class="hambugerContainer">
+                <div class="hamburgerMenu">
+                    <img class="IconDefault" src="/images/locationIcon.png">
+                    <img class="IconHover" src="/images/rick.jpeg">
+                </div>
+            </nav>
+            <!-- ======================================================== -->
+
+            <!-- HEADER NAVIGATION ICONS -->
+            <div id="headerWrapper">
+
+                <!-- top navigation bar (inner of header wrapper) -->
+                <div id="headerNavBar">
+
+                    <!-- left side of header navigation bar -->
+                    <nav id="navbarLeft">
+                        <a class="logoIcon" href="/index.html">
+                            <img class="logoIcon" src="/images/rick.jpeg" alt="">
+                        </a> 
+                    </nav>
+
+                    <!-- right side of header navigation bar -->
+                    <nav id="navbarRight">
+
+                        <!-- mailing list button -->
+                        <a class="headernavButtons" id="mailingButton" href="/index.html">
+                            <img class="IconDefault" src="/images/locationIcon.png">
+                            <img class="IconHover" src="/images/rick.jpeg">
+                        </a> 
+
+                        <!-- profile button -->
+                        <a class="headernavButtons" id="idButton" href="/index.html">
+                                <img class="IconDefault" src="/images/locationIcon.png">
+                                <img class="IconHover" src="/images/rick.jpeg">
+                        </a>
+
+                        <!-- cart button -->
+                        <a class="headernavButtons" id="cartButton" href="/htmlPages/cart/cart.html">
+                                <img class="IconDefault" src="/images/locationIcon.png">
+                                <img class="IconHover" src="/images/rick.jpeg">
+                        </a>
+
+                    </nav>
+                </div>
+
+            </div>
+        </header>
+<!-- ==================== -->
+
+    <!-- BODY (PAGE) CONTAINER -->
+    <!-- body contents -->
+    <div id="bodyWrapper">
+
+        <div class="shopTitle">
+            <h1>Your Cart :D</h1>
+        </div>
+        
+            <div class="tableHeaders-Containers">
+                <div class="tableHeaders">
+                    <!-- table header -->
+                    <!-- product image -->
+                    <h6 class="tablecells-header" id="product-title">Product</h6> 
+                    
+                    <!-- Price -->
+                    <h6 class="tablecells-header" id="product-price">Price</h6> 
+                    
+                    <!-- Quanity -->
+                    <h6 class="tablecells-header" id="product-qty">Quantity</h6> 
+                    
+                    <!-- Total -->
+                    <h6 class="tablecells-header" id="product-total">Total</h6>
+                </div>
+            </div>
+
+
+            <div class="allAddedProducts-Container">
+                <table class="allAddedProducts">
+                <!-- added product rows -->
+
+                    <!-- added product 1 -->
+                    <tr class="productRows" id="addedproducts">
+                        <td class="tablecells">
+                            <img class="productimages" src="/images/rick.jpeg">
+                        </td>
+
+                        <td class="tablecells" id="product-desciption">
+                            <h3>Shirt</h5>
+                            <p>This is not a shirt, but a Rick. Still quite expensive,
+                                can't deny that. </p>
+                            <p>Estimated to arrive Mar 21 - 34 </p>
+                        </td>
+
+                        <td class="tablecells" id="add-price">&dollar; 999.99</td>
+
+                        <td class="tablecells">
+                            <input class="quanity-bar" id="add-qty" type="number" value="1" min="1">
+                        </td>
+
+                        <td class="tablecells" id="add-total">&dollar; 999.99</td>
+                    </tr>
+                    <tr class="productRows" id="addedproducts">
+                        <td class="tablecells">
+                            <img class="productimages" src="/images/rick.jpeg">
+                        </td>
+
+                        <td class="tablecells" id="product-desciption">
+                            <h3>Shirt</h5>
+                            <p>This is not a shirt, but a Rick. Still quite expensive,
+                                can't deny that. </p>
+                            <p>Estimated to arrive Mar 21 - 34 </p>
+                        </td>
+
+                        <td class="tablecells" id="add-price">&dollar; 999.99</td>
+
+                        <td class="tablecells">
+                            <input class="quanity-bar" id="add-qty" type="number" value="1" min="1">
+                        </td>
+
+                        <td class="tablecells" id="add-total">&dollar; 999.99</td>
+                    </tr>
+                    <tr class="productRows" id="addedproducts">
+                        <td class="tablecells">
+                            <img class="productimages" src="/images/rick.jpeg">
+                        </td>
+
+                        <td class="tablecells" id="product-desciption">
+                            <h3>Shirt</h5>
+                            <p>This is not a shirt, but a Rick. Still quite expensive,
+                                can't deny that. </p>
+                            <p>Estimated to arrive Mar 21 - 34 </p>
+                        </td>
+
+                        <td class="tablecells" id="add-price">&dollar; 999.99</td>
+
+                        <td class="tablecells">
+                            <input class="quanity-bar" id="add-qty" type="number" value="1" min="1">
+                        </td>
+
+                        <td class="tablecells" id="add-total">&dollar; 999.99</td>
+                    </tr>
+                    <tr class="productRows" id="addedproducts">
+                        <td class="tablecells">
+                            <img class="productimages" src="/images/rick.jpeg">
+                        </td>
+
+                        <td class="tablecells" id="product-desciption">
+                            <h3>Shirt</h5>
+                            <p>This is not a shirt, but a Rick. Still quite expensive,
+                                can't deny that. </p>
+                            <p>Estimated to arrive Mar 21 - 34 </p>
+                        </td>
+
+                        <td class="tablecells" id="add-price">&dollar; 999.99</td>
+
+                        <td class="tablecells">
+                            <input class="quanity-bar" id="add-qty" type="number" value="1" min="1">
+                        </td>
+
+                        <td class="tablecells" id="add-total">&dollar; 999.99</td>
+                    </tr>
+                    
+                </table>
+            </div>
+        
+
+        <div class="subtotalTable-Container">
+            <table class="subtotalTable">
+                <!-- END CELL + SUBTOTAL PRICE AMOUNT -->
+                <tr class="productRows" id="addedproducts">
+                    <td class="tablecells"> </td>
+                    <td class="tablecells" id="product-desciption"> </td>
+                    <td class="tablecells"> </td>
+                    <td class="tablecells"> SubTotal:  </td>
+
+                    <td class="tablecells">&dollar; 2,999.97</td>
+                </tr>
+
+                <a class="checkoutLink" href="/htmlPages/cart/checkout-info.html">
+                    Proceed to Checkout
+                </a>
+            </table>
+        </div>
+    </div>
+
+<!-- ==================== -->
+
+    <!-- FOOTER CONTAINER -->   
+        <footer id="footerBanner">
+            <h4>Designed By:</h4>
+            <div class="names">
+                <p>Releena Heather C. Escalante</p>
+                <p>&ensp; & &ensp;</p>
+                <p id="SecretName">Dexter Paul Anton M. Escanilla</p>
+            </div>
+            <p>BSIT - 12 M1</p>
+        </footer>
+
+    </div>
+
+    <script src="/javascriptFunctions/hamburger.js"></script>
+    <script src="/javascriptFunctions/dropdown.js"></script>
+</body>
+</html>

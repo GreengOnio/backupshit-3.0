@@ -1,0 +1,59 @@
+#bodyWrapper {
+    display: grid;
+    grid-template-columns: 25vh auto 25vh;
+
+    grid-column: 1 / 4;
+    grid-row: 2;
+}
+
+.orderdetails-container {
+    grid-column: 2 / 3;
+
+    height: 100%;
+}
+
+table {
+    table-layout: fixed;
+
+    margin-bottom: 2vh;
+
+    width: 100%;
+}
+
+td {
+    padding: 1vh;
+
+    font-size: smaller;
+    text-align: center;
+}
+
+/* --------------------------- */
+/* USER INFO TABLE */
+.table-bold-cells, .table-info-input{
+    text-align: left;
+    font-size: smaller;
+}
+
+/* IMAGE SECTION */
+img {
+    width: 100%;
+}
+/* --------------------------- */
+
+#subtotal-table-container {
+    display: flex;
+    justify-content: flex-end;
+
+    width: 100%;
+    height: fit-content;
+}
+
+.subtotal-subheader {
+    text-align: right;
+}
+
+#subtotal-table {
+    width: 30%;
+
+    text-align: left;
+}

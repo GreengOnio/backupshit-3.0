@@ -1,0 +1,184 @@
+
+#bodyWrapper {  
+    display: grid;
+    grid-template-columns: 25vh auto 25vh;
+
+    grid-column: 1 / 4;
+    grid-row: 2;
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 70vh auto;
+
+    grid-column: 2 / 3;
+    grid-row: 1;
+    
+    margin-left: 12vh;
+    margin-right: 12vh;
+
+    height: fit-content;
+}
+/* -------------------- */
+
+/* LEFT SIDE CONTAINER */
+.item-image-section {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+
+    grid-column: 1 / 2;
+
+    height: 100%;
+    width: 100%;
+}
+
+img {
+    max-height: 75vh;
+    width: 100%;
+}
+
+/* -------------------- */
+
+/* RIGHT SIDE CONTAINER */
+.right-side-container {
+    display: flex;
+    flex-direction: column;
+
+    grid-column: 2 / 3;
+}
+
+.item-title-section {
+    display: flex;
+    flex-direction: column;
+
+    grid-column: 2 / 3;
+
+    height: 35vh;
+}
+
+/* item title section */
+.item-header {
+    padding: 5vh;
+}
+
+.item-labels {
+    margin-top: 3vh;
+    margin-bottom: 1vh;
+}
+
+/* item user input section */
+.user-input {
+    display: flex;
+    flex-direction: row;
+    
+    gap: 2vh;
+
+    padding-left: 5vh;
+    padding-right: 5vh;
+    
+    min-height: 8vh;
+    max-height: 8vh;
+}
+
+.quanity-bar {
+    width: 25%;
+
+    padding: 1vh;
+
+    text-align: center;
+
+    border: solid 1px black;
+}
+
+.addtobutton {
+    width: 100%;
+}
+
+/* item  details / desctiption section */
+.item-details {
+    display: flex;
+    flex-direction: column;
+
+    height: 50%;
+}
+
+/* dropdown menu container */
+.details-dropdown {
+  padding-top: 1vh;
+  padding-left: 5vh;
+  padding-right: 5vh;
+
+  border-radius: 8px;
+}
+
+/* item details - drowndown button */
+#menu-button{
+  display: flex;
+  justify-content: space-between;
+
+  background-color: transparent;
+
+  cursor: pointer;
+  padding-top: 3vh;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+  transition: 0.4s;
+}
+
+#menu-button.active, #menu-button:hover {
+  color: rgb(255, 132, 37);
+}
+
+.dropdown_content {
+  margin-bottom: 2vh;
+  padding-right: 2vh;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease-out;
+}
+
+.menu-container {
+  display: flex;
+  justify-content: space-evenly;
+  height: fit-content;
+  width: 100%;
+
+  border: solid 1px rgb(0, 255, 55);
+}
+
+/* icon container */
+.icon-container {
+    display: flex;
+    justify-content: end;
+    width: 10%;
+}
+
+/* rotates icon when button is clicked*/
+#menu-icon {
+  transition: transform 0.2s;
+
+  rotate: 90deg;
+}
+
+#menu-button.active #menu-icon {
+  transform: rotate(180deg);
+}
+
+/* for hamburger menu */
+ #shop-button {
+    font-size: 2rem;
+
+ }
+
+         /* rotates icon when button is clicked*/
+        #shop-dropdown-icon{
+        transition: transform 0.2s;
+        }
+
+        #shop-button.active #shop-dropdown-icon {
+        transform: rotate(180deg);
+        }

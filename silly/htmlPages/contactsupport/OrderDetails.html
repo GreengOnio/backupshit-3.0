@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Details</title>
+    <link rel="icon" href="/images/rick.ico">
+    <link rel="stylesheet" href="/newOverallLayout.css">
+    <link rel="stylesheet" href="/css/cssLayouts/navLayout.css">
+    <link rel="stylesheet" href="/css/orderdetails.css">
+    <!--MAIN SHOP: APPAREL PAGE-->
+</head>
+<body>
+    <div id="pageGrid">
+        <!--HEADER CONTAINER: LOGO + SHOPPING NAVIGATION BAR (LOC/CART)-->
+        <header id="headerBanner">
+            <!-- actual content of the hamburger menu -->
+            <div class="hideHamburgerMenu">
+                <div class="closeButtonContainer">
+                    <img class="closeButton" src="/images/rick.jpeg">
+                </div>
+
+                <!-- HOME SECTION -->
+                <h4>
+                    <a class="categories" href="/index.html">
+                        Home
+                        <img class="choice-icons" src="/images/rick.jpeg">
+                    </a>
+                </h4>         
+
+                <!-- SHOP SECTION -->
+                <div>
+                    <button class="dropdown-button">
+                    Shop
+                        <div class="icon-container">
+                            <span class="dropdown-icon">&blacktriangledown;</span>
+                        </div>
+                    </button>
+
+                    <div class="dropdown_content">
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopBrowseAll.html">
+                                Browse All
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopApparel.html">
+                                Apparel
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopAccessories.html">
+                                Accessories
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopStationery.html">
+                                Stationery
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopPlushToys.html">
+                                Plush Toy
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                    </div>
+                </div>
+
+                <!-- CONTACT US SECTION -->
+                <h4>
+                    <a class="categories" href="/htmlPages/contactsupport/OrderIPlaced.html">
+                        Contact Us
+                        <img class="choice-icons" src="/images/rick.jpeg">
+                    </a>
+                </h4>                    
+            </div>
+
+            <!-- icon display for hamburger menu -->
+            <nav class="hambugerContainer">
+                <div class="hamburgerMenu">
+                    <img class="IconDefault" src="/images/locationIcon.png">
+                    <img class="IconHover" src="/images/rick.jpeg">
+                </div>
+            </nav>
+            <!-- ======================================================== -->
+
+            <!-- HEADER NAVIGATION ICONS -->
+            <div id="headerWrapper">
+
+                <!-- top navigation bar (inner of header wrapper) -->
+                <div id="headerNavBar">
+
+                    <!-- left side of header navigation bar -->
+                    <nav id="navbarLeft">
+                        <a class="logoIcon" href="/index.html">
+                            <img class="logoIcon" src="/images/rick.jpeg" alt="">
+                        </a> 
+                    </nav>
+
+                    <!-- right side of header navigation bar -->
+                    <nav id="navbarRight">
+
+                        <!-- mailing list button -->
+                        <a class="headernavButtons" id="mailingButton" href="/index.html">
+                            <img class="IconDefault" src="/images/locationIcon.png">
+                            <img class="IconHover" src="/images/rick.jpeg">
+                        </a> 
+
+                        <!-- profile button -->
+                        <a class="headernavButtons" id="idButton" href="/index.html">
+                                <img class="IconDefault" src="/images/locationIcon.png">
+                                <img class="IconHover" src="/images/rick.jpeg">
+                        </a>
+
+                        <!-- cart button -->
+                        <a class="headernavButtons" id="cartButton" href="/htmlPages/cart/cart.html">
+                                <img class="IconDefault" src="/images/locationIcon.png">
+                                <img class="IconHover" src="/images/rick.jpeg">
+                        </a>
+
+                    </nav>
+                </div>
+
+            </div>
+        </header>
+<!-- ==================== -->
+
+        <!-- BODY (PAGE) CONTAINER -->
+            <!-- body contents -->
+        <div id="bodyWrapper">
+            <div class="orderdetails-container">
+                <h1>01480 Order Details</h1>
+                <hr>
+                <!-- ORDER DETAILS -->
+                <div>
+                    <table class="info-tables" id="user-ship-info-table">
+                        <colgroup>
+                            <col style="width:14%"> <!-- user info subheader -->
+                            <col style="width:60%"> <!-- user info input -->
+                            <col style="width:18%"> <!-- shipping as complete -->
+                            <col style="width:18%"> <!-- shipping method -->
+                        </colgroup>
+                        <!-- table header cells -->
+                        <tbody>
+                            <tr>
+                                <!-- First Name for shipping adddress column -->
+                                <th class="table-bold-cells">Order no.</th>
+                                <td class="table-info-input">01480</td>
+                            </tr>
+                            <tr>
+                                <!-- First Name for shipping adddress column -->
+                                <th class="table-bold-cells">Order date</th>
+                                <td class="table-info-input">02/15/2045</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <hr>
+
+                <!-- SHIPPING INFORMATION LABEL -->
+                <div class="shippinginfo-table-container">
+                    <h2>Shipping Information</h3>
+
+                    <!-- SHIPPING INFORMATION TABLE : USER INFO + SHIPPING STATUS/METHOD/SCHEDULE -->
+                    <table id="user-ship-info-table">
+                        <colgroup>
+                            <col style="width:14%"> <!-- user info subheader -->
+                            <col style="width:60%"> <!-- user info input -->
+                            <col style="width:18%"> <!-- shipping as complete -->
+                            <col style="width:18%"> <!-- shipping method -->
+                        </colgroup>
+                        <!-- table header cells -->
+                        <tbody>
+                            <tr>
+                                <!-- First Name for shipping adddress column -->
+                                <th class="table-bold-cells">First name</th>
+                                <td class="table-info-input">Jon</td>
+                                <!-- Yes / No for shipping as complete column -->
+                                <th class="table-bold-cells">Shipping method</td>
+                                <td class="table-info-input">Standard delivery</td>
+                            </tr>
+
+                            <tr>
+                                <!-- Last Name for shipping address column -->
+                                <th class="table-bold-cells">Surname</th>
+                                <td class="table-info-input">Arbuckle</td>
+                                <th class="table-bold-cells">Shipment date</th>
+                                <td class="table-info-input">02/15/2045</th>
+                            </tr>
+
+                            <tr>
+                                <!-- Home Address for shipping address column -->
+                                <th class="table-bold-cells">Home Address</th>
+                                <td class="table-info-input"> 357 Shady Grove Lane, Rick Street, Somewhere Town,</td>
+                                <th class="table-bold-cells">Scheduled delivery</td>
+                                <td class="table-info-input">02/15/2046</td>
+                            </tr>
+
+                            <tr>
+                                <!-- City for shipping address column-->
+                                <th class="table-bold-cells">City</th>
+                                <td class="table-info-input">Imus</td>
+                                <th class="table-bold-cells">Shipping status</td>
+                                <td class="table-info-input">Processing</td>
+                            </tr>
+
+                            <tr>
+                                <!-- State for shipping address column -->
+                                <th class="table-bold-cells">Region</th>
+                                <td class="table-info-input">Cavite</td>
+                            </tr>
+
+                            <tr>
+                                <!-- Country for shipping address column -->
+                                <th class="table-bold-cells">Country</th>
+                                <td class="table-info-input">Philippines</td>
+                            </tr>
+
+                            <tr>
+                                <!-- ZIP Code for shipping address column -->
+                                <th class="table-bold-cells">ZIP Code</th>
+                                <td class="table-info-input">1403</td>
+                            </tr>
+
+                            <tr>
+                                <!-- Email address for shipping address column -->
+                                <th class="table-bold-cells">Email address</th>
+                                <td class="table-info-input">jon.arbuckle@gmail.com</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                    <hr>
+
+                    <!-- SHIPPING INFORMATION : PRODUCTS -->
+                    <!-- table header cells -->
+                    <table id="productsinfo-table">
+                        <colgroup>
+                            <col style="width:15vh"> <!-- item image -->
+                            <col style="width:12%"> <!-- item name + size + color -->
+                            <col style="width:30%"> <!-- shipping as complete -->
+                            <col style="width:18%"> <!-- shipping method -->
+                            <col style="width:18%"> <!-- shipping method -->
+                            <col style="width:18%"> <!-- shipping method -->
+                        </colgroup> 
+                        <thead> 
+                            <tr>
+                                <th colspan="3">Items</th>
+                                <th>Qty.</th>
+                                <th>Price</th>
+                                <th>Total</th>
+                            </tr>
+                        </thead> 
+                        <!-- =========================== -->
+
+                        <!-- PRODUCT 1 -->
+                        <tbody>
+                            <div>
+                                <tr>
+                                    <td class="product-images-cells" rowspan="5">
+                                        <img src="/images/rick.jpeg">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th class="table-bold-cells">Product Name</th>
+                                    <td class="table-info-input">Rickity Rick Prick Pickle Pick</td>
+                                    <td>10</td>
+                                    <td>&dollar; 999.99</td>
+                                    <td>&dollar; 2,999.97</td>
+                                </tr>
+
+                                <tr>
+                                    <th class="table-bold-cells">Size</th>
+                                    <td class="table-info-input">Collosal</td>
+                                </tr>
+
+                                <tr>
+                                    <th class="table-bold-cells">Color</th>
+                                    <td class="table-info-input">Pink</td>
+                                </tr>
+                                
+                            </div>
+                        </tbody>
+
+                        <!-- PRODUCT 2 -->
+                        <tbody>
+                            <div>
+                                <tr>
+                                    <td class="product-images-cells" rowspan="5">
+                                        <img src="/images/rick.jpeg">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th class="table-bold-cells">Product Name:</th>
+                                    <td class="table-info-input">Rickity Rick Prick Pickle Pick</td>
+                                    <td>10</td>
+                                    <td>&dollar; 999.99</td>
+                                    <td>&dollar; 2,999.97</td>
+                                </tr>
+
+                                <tr>
+                                    <th class="table-bold-cells">Size</th>
+                                    <td class="table-info-input">Collosal</td>
+                                </tr>
+
+                                <tr>
+                                    <th class="table-bold-cells">Color</th>
+                                    <td class="table-info-input">Pink</td>
+                                </tr>
+                                
+                            </div>
+                        </tbody>
+
+                        <!-- PRODUCT 3 -->
+                        <tbody>
+                            <div>
+                                <tr>
+                                    <td class="product-images-cells" rowspan="5">
+                                        <img src="/images/rick.jpeg">
+                                    </td>
+                                </tr>
+
+                                <tr>
+                                    <th class="table-bold-cells">Product Name</th>
+                                    <td class="table-info-input">Rickity Rick Prick Pickle Pick</td>
+                                    <td>10</td>
+                                    <td>&dollar; 999.99</td>
+                                    <td>&dollar; 2,999.97</td>
+                                </tr>
+
+                                <tr>
+                                    <th class="table-bold-cells">Size</th>
+                                    <td class="table-info-input">Collosal</td>
+                                </tr>
+
+                                <tr>
+                                    <th class="table-bold-cells">Color</th>
+                                    <td class="table-info-input">Pink</td>
+                                </tr>
+                                
+                            </div>
+                        </tbody>
+                    </table>
+
+                        <!-- SUBTOTAL TABLE -->
+                    <div id="subtotal-table-container">
+                        <table id="subtotal-table">
+                            <colgroup>
+                                <col style="width:12%">
+                                <col style="width:8.2%">
+                            </colgroup>
+                            <tbody>
+                                <tr>
+                                    <td class="subtotal-subheader">Order Subtotal</td>
+                                    <td class="table-info-input">&dollar; 8,999.91 </td>
+                                </tr>
+
+                                <tr>
+                                    <td class="subtotal-subheader">Shipping</td>
+                                    <td class="table-info-input">&dollar; 99.99</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="subtotal-subheader">Discount</td>
+                                    <td class="table-info-input">-&dollar; 2249.98</td>
+                                </tr>
+
+                                <tr>
+                                    <td class="subtotal-subheader">Order Total</td>
+                                    <td class="table-info-input">&dollar; 6,749.93</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div> 
+                    <hr>
+
+                    <!-- BILLING INFORMATION LABEL -->
+                    <h2>Billing Information</h3>
+
+                    <!-- BILLING INFORMATION TABLE -->
+                    <table id="user-ship-info-table">
+                        <colgroup>
+                            <col style="width:14%"> <!-- user info subheader -->
+                            <col style="width:60%"> <!-- user info input -->
+                            <col style="width:18%"> <!-- shipping as complete -->
+                            <col style="width:18%"> <!-- shipping method -->
+                        </colgroup>
+                        <!-- table header cells -->
+                        <tbody>
+                            <tr>
+                                <!-- billing menthod -->
+                                <th class="table-bold-cells">Billing method</th>
+                                <td class="table-info-input">PayPal</td>
+                            </tr>
+
+                            <tr>
+                                <!-- account number -->
+                                <th class="table-bold-cells">Account no.</th>
+                                <td class="table-info-input">*******6969</td>
+                            </tr>
+
+                            <tr>
+                                <!-- expiration date -->
+                                <th class="table-bold-cells">Expiration date</th>
+                                <td class="table-info-input">02/30/2126</td>
+
+                            </tr>
+
+                            <tr>
+                                <!-- amount-->
+                                <th class="table-bold-cells">Amount</th>
+                                <td class="table-info-input">&dollar; 99999.99</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+<!-- ==================== -->
+        <!-- FOOTER CONTAINER -->   
+        <footer id="footerBanner">
+            <h4>Designed By:</h4>
+            <div class="names">
+                <p>Releena Heather C. Escalante</p>
+                <p>&ensp; & &ensp;</p>
+                <p id="SecretName">Dexter Paul Anton M. Escanilla</p>
+            </div>
+            <p>BSIT - 12 M1</p>
+        </footer>
+    </div>
+
+    <script src="/javascriptFunctions/hamburger.js"></script>
+    <script src="/javascriptFunctions/dropdown.js"></script>
+</body>
+</html>

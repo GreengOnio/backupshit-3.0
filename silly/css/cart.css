@@ -1,0 +1,167 @@
+#bodyWrapper{
+    display: grid;
+    grid-template-rows: 10vh 8vh auto 14vh !important;
+    grid-column: 2 / 3;
+    grid-row: 2;
+
+    margin-bottom: 3vh;
+
+    min-height: 62.5vh;
+    max-height: fit-content;
+
+    width: 100%;
+
+    border: solid 2px red;
+}
+
+.shopTitle {
+    display: flex;
+    justify-content: center;
+
+    width: 100%;
+    height: 100%;
+
+    grid-column: 1 / 5;
+    grid-row: 1;
+}
+/* ---------------------------- */
+
+.tableHeaders-Containers {
+    grid-column: 1 / 5;
+    grid-row: 2;
+
+    border: solid 2px orange;
+}
+
+.tableHeaders {
+    display: grid;
+    grid-template-columns: auto 20vh 20vh 20vh !important;
+    width: 100%;
+}
+
+#product-title {
+    grid-column: 1 / 2;
+    border: solid 1px rgb(0, 242, 255);
+}
+
+#product-price {
+    grid-column: 2 / 3;
+    border: solid 1px blue;
+}
+
+#product-qty, #add-qty {
+    grid-column: 3 / 4;
+}
+
+#product-total {
+    grid-column: 4 / 5;
+}
+
+/* ---------------------------- */
+
+.allAddedProducts-Container {
+    display: flex;
+    align-items: flex-start;
+
+    grid-column: 1 / 5;
+    grid-row: 3;
+
+    height: 70vh;
+
+    overflow: scroll;
+
+    border: solid 2px blue;
+}
+
+.allAddedProducts {
+    display: grid;
+    grid-template-columns: auto 20vh 20vh 20vh !important;
+
+    width: 100%;
+
+    border: solid 2px rgb(0, 255, 55);
+}
+
+ #add-price {
+    grid-column: 2 / 3;
+    grid-row: 1;
+ }
+
+#add-qty{
+    grid-column: 3 / 4;
+    grid-row: 1;
+
+}
+
+#add-total {
+    grid-column: 4 / 5;
+    grid-row: 1;
+}
+
+
+#addedproducts {
+    display: flex;
+    justify-content: space-between;
+}
+
+/* ---------------------------------- */
+
+.subtotalTable-Container{
+    display: flex;
+    align-items: flex-end;
+    flex-direction: column-reverse;
+
+    grid-column: 1 / 5;
+    grid-row: 4;
+
+    border: solid 2px yellow;
+}
+
+.tablecells-header {
+    border-bottom: solid 1px black;
+}
+
+.tablecells, .tablecells-header{
+    padding: 2vh;
+
+    white-space: nowrap;
+    text-align: center;
+}
+
+#product-desciption, #product-title{
+    white-space: wrap;
+    text-align: left;
+}
+
+#product-desciption {
+    width: 100%;
+}
+
+.productimages {
+    height: 20vh;
+    width: 15vh;
+}
+
+.quanity-bar {
+    text-align: center;
+    padding: 1vh;
+    width: 8vh;
+}
+
+.checkoutLink {
+    display: flex;
+    justify-content: center;
+
+    width: 30vh;
+
+    margin-right: 2vh;
+
+    padding: 8px;
+
+    text-decoration: none;
+
+    color: black;
+
+    border: solid 1px black;
+    border-radius: 5px;
+}

@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Staionery</title>
+    <link rel="icon" href="/images/rick.ico">
+    <link rel="stylesheet" href="/newOverallLayout.css">
+    <link rel="stylesheet" href="/css/cssLayouts/navLayout.css">
+    <link rel="stylesheet" href="/css/cssLayouts/productdisplayLayout.css">
+    <!--MAIN SHOP: BROWSE ALL-->
+</head>
+<body>
+    <div id="pageGrid">
+    <!--HEADER CONTAINER: LOGO + SHOPPING NAVIGATION BAR (LOC/CART)-->
+        <header id="headerBanner">
+            <!-- actual content of the hamburger menu -->
+            <div class="hideHamburgerMenu">
+                <div class="closeButtonContainer">
+                    <img class="closeButton" src="/images/rick.jpeg">
+                </div>
+
+                <!-- HOME SECTION -->
+                <h4>
+                    <a class="categories" href="/index.html">
+                        Home
+                        <img class="choice-icons" src="/images/rick.jpeg">
+                    </a>
+                </h4>
+
+                <!-- SHOP SECTION -->
+                <div>
+                    <button class="dropdown-button">
+                    Shop
+                        <div class="icon-container">
+                            <span class="dropdown-icon">&blacktriangledown;</span>
+                        </div>
+                    </button>
+
+                    <div class="dropdown_content">
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopBrowseAll.html">
+                                Browse All
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopApparel.html">
+                                Apparel
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopAccessories.html">
+                                Accessories
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories">
+                                Stationery
+                                <img class="default-page-icon" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopPlushToys.html">
+                                Plush Toys
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                    </div>
+                </div>
+
+                <!-- CONTACT US SECTION -->
+                <h4>
+                    <a class="categories" href="/htmlPages/contactsupport/OrderIPlaced.html">
+                        Contact Us
+                        <img class="choice-icons" src="/images/rick.jpeg">
+                    </a>
+                </h4>                    
+            </div>
+
+            <!-- icon display for hamburger menu -->
+            <nav class="hambugerContainer">
+                <div class="hamburgerMenu">
+                    <img class="IconDefault" src="/images/locationIcon.png">
+                    <img class="IconHover" src="/images/rick.jpeg">
+                </div>
+            </nav>
+            <!-- ======================================================== -->
+
+            <!-- HEADER NAVIGATION ICONS -->
+            <div id="headerWrapper">
+
+                <!-- top navigation bar (inner of header wrapper) -->
+                <div id="headerNavBar">
+
+                    <!-- left side of header navigation bar -->
+                    <nav id="navbarLeft">
+                        <a class="logoIcon" href="/index.html">
+                            <img class="logoIcon" src="/images/rick.jpeg" alt="">
+                        </a> 
+                    </nav>
+
+                    <!-- right side of header navigation bar -->
+                    <nav id="navbarRight">
+
+                        <!-- mailing list button -->
+                        <a class="headernavButtons" id="mailingButton" href="/index.html">
+                            <img class="IconDefault" src="/images/locationIcon.png">
+                            <img class="IconHover" src="/images/rick.jpeg">
+                        </a> 
+
+                        <!-- profile button -->
+                        <a class="headernavButtons" id="idButton" href="/index.html">
+                                <img class="IconDefault" src="/images/locationIcon.png">
+                                <img class="IconHover" src="/images/rick.jpeg">
+                        </a>
+
+                        <!-- cart button -->
+                        <a class="headernavButtons" id="cartButton" href="/htmlPages/cart/cart.html">
+                                <img class="IconDefault" src="/images/locationIcon.png">
+                                <img class="IconHover" src="/images/rick.jpeg">
+                        </a>
+
+                    </nav>
+                </div>
+
+            </div>
+        </header>
+<!-- ==================== -->
+
+    <!-- BODY (PAGE) CONTAINER -->
+        <!-- body contents -->
+    <div id="bodyWrapper">
+        <div class="title-box">
+            <h1>Stationery</h1>
+        </div>
+        
+        <!-- product display 1 -->
+        <div class="productBox" id="product 1">
+            <a class="item-info-container" href="/htmlPages/products/apparel-product1.html">
+                <div class="productImageBox">
+                    <img class="productPlaceHolder" id="rickDefault" src="/images/rick.jpeg">
+                    <img class="productPlaceHolder" id="notrickHover" src="/images/locationIcon.png">
+                </div>
+
+                <div class="productDetails">
+                    <div class="productName">Rick Rick Rick Rick Rick Rick Ric</div>
+                    <div class="productPrice"><b>$999.99</b></div>
+                </div>
+            </a>
+        </div>
+
+
+    </div>
+
+<!-- ==================== -->
+
+    <!-- FOOTER CONTAINER -->   
+        <footer id="footerBanner">
+            <h4>Designed By:</h4>
+            <div class="names">
+                <p>Releena Heather C. Escalante</p>
+                <p>&ensp; & &ensp;</p>
+                <p id="SecretName">Dexter Paul Anton M. Escanilla</p>
+            </div>
+            <p>BSIT - 12 M1</p>
+        </footer>
+
+    </div>
+
+    <script src="/javascriptFunctions/hamburger.js"></script>
+    <script src="/javascriptFunctions/dropdown.js"></script>
+</body>
+</html>

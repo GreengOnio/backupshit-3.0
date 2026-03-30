@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="icon" href="/images/rick.ico">
+    <link rel="stylesheet" href="/css/cssLayouts/indexOverallLayout.css">
+    <link rel="stylesheet" href="/css/cssLayouts/navLayout.css">
+    <link rel="stylesheet" href="/css/index.css">
+    <!--MAIN SHOP: APPAREL PAGE-->
+</head>
+<body>
+    <div id="pageGrid">
+    <!--HEADER CONTAINER: LOGO + SHOPPING NAVIGATION BAR (LOC/CART)-->
+        <header id="headerBanner">
+            <!-- actual content of the hamburger menu -->
+            <div class="hideHamburgerMenu">
+                <div class="closeButtonContainer">
+                    <img class="closeButton" src="/images/rick.jpeg">
+                </div>
+
+                <!-- HOME SECTION -->
+                <h4 class="categories">
+                    Home
+                    <img class="default-page-icon" src="/images/rick.jpeg">
+                </h4>
+
+                <!-- SHOP SECTION -->
+                <div>
+                    <button class="dropdown-button">
+                    Shop
+                        <div class="icon-container">
+                            <span class="dropdown-icon">&blacktriangledown;</span>
+                        </div>
+                    </button>
+
+                    <div class="dropdown_content">
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopBrowseAll.html">
+                                Browse All
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopApparel.html">
+                                Apparel
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopAccessories.html">
+                                Accessories
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopStationery.html">
+                                Stationery
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopPlushToys.html">
+                                Plush Toy
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                    </div>
+                </div>
+
+                <!-- CONTACT US SECTION -->
+                <h4>
+                    <a class="categories" href="/htmlPages/contactsupport/OrderIPlaced.html">
+                        Contact Us
+                        <img class="choice-icons" src="/images/rick.jpeg">
+                    </a>
+                </h4>                    
+            </div>
+
+            <!-- icon display for hamburger menu -->
+            <nav class="hambugerContainer">
+                <div class="hamburgerMenu">
+                    <img class="IconDefault" src="/images/locationIcon.png">
+                    <img class="IconHover" src="/images/rick.jpeg">
+                </div>
+            </nav>
+            <!-- ======================================================== -->
+
+            <!-- HEADER NAVIGATION ICONS -->
+            <div id="headerWrapper">
+
+                <!-- top navigation bar (inner of header wrapper) -->
+                <div id="headerNavBar">
+
+                    <!-- left side of header navigation bar -->
+                    <nav id="navbarLeft">
+                        <a class="logoIcon" href="/index.html">
+                            <img class="logoIcon" src="/images/rick.jpeg" alt="">
+                        </a> 
+                    </nav>
+
+                    <!-- right side of header navigation bar -->
+                    <nav id="navbarRight">
+
+                        <!-- mailing list button -->
+                        <div class="headernavButtons">
+                            <img class="IconDefault" id="mailButton" src="/images/locationIcon.png" onclick="openMailingList()">
+                            <img class="IconHover" src="/images/rick.jpeg">
+                        </div> 
+
+                        <!-- profile button -->
+                        <div class="headernavButtons">
+                            <img class="IconDefault" id="profileButton" src="/images/locationIcon.png">
+                            <img class="IconHover" src="/images/rick.jpeg">
+                        </div>
+
+                        <!-- cart button -->
+                        <a class="headernavButtons" id="cartButton" href="/htmlPages/cart/cart.html">
+                                <img class="IconDefault" src="/images/locationIcon.png">
+                                <img class="IconHover" src="/images/rick.jpeg">
+                        </a>
+
+                    </nav>
+                </div>
+
+            </div>
+        </header>
+<!-- ==================== -->
+
+        <!-- BODY (PAGE) CONTAINER -->
+            <!-- body contents -->
+        <div id="bodyWrapper">
+
+            <!-- intro banner -->
+            <div class="introbannerContainer">
+                <div class="introbannerWrapper">
+                    <img class="introImages" id="welcomeImage" src="/images/rick.jpeg">
+                </div>
+            </div>
+
+            <!-- navigation icons/pictures -->
+            <div class="navigationIcons">
+                <a class="navigationiconsLinks" href="">
+                    <img src="">
+                </a>
+            </div>
+
+            <!-- hot air balloon -->
+            <div class="hotairballoon">
+                <img id="rickballoon" src="/images/hotairballoon.png">
+            </div>
+
+            <audio id="shopTheme" preload="auto" loop>
+                <source src="/audio/catcornerTheme.mp3">
+                <source src="/audio/CatCornerTheme.wav"> 
+            </audio>
+
+
+            <div class="naviPicsContainer">
+                <!-- contact button / mail box -->
+                <div class="naviPicSections">
+                    <a class="naviPicsButtons" id="naviContactButton" href="/htmlPages/contactsupport/OrderIPlaced.html">
+                        <img class="naviPicHover" src="/images/rick.jpeg">
+                        <img class="naviPicNoHover" src="/images/mailbox.png">
+                    </a>
+                </div>
+
+                <!-- shop button / shop building -->
+                <div class="naviPicSections">
+                    <a class="naviPicsButtons" id="naviShopButton" href="/htmlPages/mainshop/mainshopBrowseAll.html">
+                        <img class="naviPicHover" src="/images/locationIcon.png">
+                        <img class="naviPicNoHover" src="/images/shop.png">
+                    </a>
+                </div>
+
+                <!-- fountain.gif -->
+                <div class="naviPicSections" id="fountainGIF">
+                    <div class="catClick">
+                        <img class="cat-gif" id="catButton" src="/images/bagel.png">
+                    </div>
+                    <audio id="splatSFX" preload="auto">
+                        <source src="audio/splat.wav">
+                    </audio>
+
+                    <a id="naviFountainButton">
+                        <img class="fountain-gif" src="/images/fountain.png">
+                    </a>
+                </div>
+
+                <!-- mailing join button / town billboard -->
+                <div class="naviPicSections" id="naviSection-Join">
+                    <div class="naviPicsButtons" id="naviJoinButton">
+                        <img class="naviPicHover" src="/images/locationIcon.png">
+                        <img class="naviPicNoHover" src="/images/billboard.png">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CONTAINE FOR MODALS -->
+         <div class="MainModalContainer" id="loginContainer">
+                <!-- MODALS -->
+            <div class="Modals" id="loginModal">
+                <form class="modal-content" name="loginForm" onsubmit="return validateLoginForm()">
+                    
+                    <!-- MODAL HEADER -->
+                    <div class="modal-header">
+                        <div class="close-container">
+                            <span class="close-login"> &times; </span>
+                        </div>
+
+                        <h1>Login</h1>
+                    </div>
+
+                    <div class="modal-body">
+                        <!-- LOGIN EMAIL USED -->
+                        <div class="modal-input-containers">
+                            <label for="modal-email">Email</label>
+                            <input class="modal-userinput" type="email" name="loginemail" placeholder="Enter email used for account">
+                        </div>
+                        <!-- LOGIN PASSWORD -->
+                        <div class="modal-input-containers">
+                            <label for="modal-password">Password</label>
+                            <input class="modal-userinput" type="password" name="passwordinput" placeholder="Enter password">
+                        </div>
+
+                        <!-- LOGIN BUTTON -->
+                        <button class="modal-userinput" id="login-button">Login</button>
+
+                        <label for="modal-checkbox">
+                            <input id="modal-checkbox" type="checkbox">
+                            Remember me
+                        </label>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+         <div class="MainModalContainer" id="joinContainer">
+                <!-- MODALS -->
+            <div class="Modals" id="signupModal">
+                <form class="modal-content" name="mailingForm" onsubmit="return validateSignUpForm()">
+                    
+                    <!-- MODAL HEADER -->
+                    <div class="modal-header">
+                        <div class="close-container">
+                            <span class="close-mailing"> &times; </span>
+                        </div>
+
+                        <h1>Join our Mailing List!</h1>
+                        <p>Sign up to hear baout our new products and sales!</p>
+                    </div>
+
+                    <div class="modal-body">
+                        <!-- MAIL USER EMAIL-->
+                        <div class="modal-input-containers">
+                            <input class="modal-userinput" name="nameinput" type="text" placeholder="First Name">
+                        </div>
+                        <!-- MAIL USER PASSWORD -->
+                        <div class="modal-input-containers">
+                            <input class="modal-userinput" name="emailinput" type="email" name="userPassword" placeholder="Email">
+                        </div>
+
+                        <!-- MAIL SIGN IN BUTTON -->
+                         <button class="modal-userinput" id="signup-button" > Sign up! </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+
+
+
+<!-- ==================== -->
+
+    <!-- FOOTER CONTAINER -->   
+        <footer id="footerBanner">
+            <h4>Designed By:</h4>
+            <div class="names">
+                <p>Releena Heather C. Escalante</p>
+                <p>&ensp; & &ensp;</p>
+                <p id="SecretName">Dexter Paul Anton M. Escanilla</p>
+            </div>
+            <p>BSIT - 12 M1</p>
+        </footer>
+
+    </div>
+    
+    <script src="/javascriptFunctions/hamburger.js"></script>
+    <script src="/javascriptFunctions/dropdown.js"></script>
+    <script src="/javascriptFunctions/shopTheme.js"></script>
+    <script src="/javascriptFunctions/splat.js"></script>
+    <script src="/javascriptFunctions/modal.js"></script>
+
+</body>
+</html>

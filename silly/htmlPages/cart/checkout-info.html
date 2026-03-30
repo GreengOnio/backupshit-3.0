@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | Information</title>
+    <link rel="icon" href="/images/rick.ico">
+    <link rel="stylesheet" href="/newOverallLayout.css">
+    <link rel="stylesheet" href="/css/cssLayouts/navLayout.css">
+    <link rel="stylesheet" href="/css/checkout.css">
+    <!-- CHECKOUT: INFO PAGE-->
+</head>
+<body>
+    <div id="pageGrid">
+    <!--HEADER CONTAINER: LOGO + SHOPPING NAVIGATION BAR (LOC/CART)-->
+        <header id="headerBanner">
+            <!-- actual content of the hamburger menu -->
+            <div class="hideHamburgerMenu">
+                <div class="closeButtonContainer">
+                    <img class="closeButton" src="/images/rick.jpeg">
+                </div>
+
+                <!-- HOME SECTION -->
+                <h4>
+                    <a class="categories" href="/index.html">
+                        Home
+                        <img class="choice-icons" src="/images/rick.jpeg">
+                    </a>
+                </h4>         
+
+                <!-- SHOP SECTION -->
+                <div>
+                    <button class="dropdown-button">
+                    Shop
+                        <div class="icon-container">
+                            <span class="dropdown-icon">&blacktriangledown;</span>
+                        </div>
+                    </button>
+
+                    <div class="dropdown_content">
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopBrowseAll.html">
+                                Browse All
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopApparel.html">
+                                Apparel
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopAccessories.html">
+                                Accessories
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopStationery.html">
+                                Stationery
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                        <h5>
+                            <a class="categories" href="/htmlPages/mainshop/mainshopPlushToys.html">
+                                Plush Toy
+                                <img class="choice-icons" src="/images/rick.jpeg">
+                            </a>
+                        </h5>
+                    </div>
+                </div>
+
+                <!-- CONTACT US SECTION -->
+                <h4>
+                    <a class="categories" href="/htmlPages/contactsupport/OrderIPlaced.html">
+                        Contact Us
+                        <img class="choice-icons" src="/images/rick.jpeg">
+                    </a>
+                </h4>                    
+            </div>
+
+            <!-- icon display for hamburger menu -->
+            <nav class="hambugerContainer">
+                <div class="hamburgerMenu">
+                    <img class="IconDefault" src="/images/locationIcon.png">
+                    <img class="IconHover" src="/images/rick.jpeg">
+                </div>
+            </nav>
+            <!-- ======================================================== -->
+
+            <!-- HEADER NAVIGATION ICONS -->
+            <div id="headerWrapper">
+
+                <!-- top navigation bar (inner of header wrapper) -->
+                <div id="headerNavBar">
+
+                    <!-- left side of header navigation bar -->
+                    <nav id="navbarLeft">
+                        <a class="logoIcon" href="/index.html">
+                            <img class="logoIcon" src="/images/rick.jpeg" alt="">
+                        </a> 
+                    </nav>
+
+                    <!-- right side of header navigation bar -->
+                    <nav id="navbarRight">
+
+                        <!-- mailing list button -->
+                        <a class="headernavButtons" id="mailingButton" href="/index.html">
+                            <img class="IconDefault" src="/images/locationIcon.png">
+                            <img class="IconHover" src="/images/rick.jpeg">
+                        </a> 
+
+                        <!-- profile button -->
+                        <a class="headernavButtons" id="idButton" href="/index.html">
+                                <img class="IconDefault" src="/images/locationIcon.png">
+                                <img class="IconHover" src="/images/rick.jpeg">
+                        </a>
+
+                        <!-- cart button -->
+                        <a class="headernavButtons" id="cartButton" href="/htmlPages/cart/cart.html">
+                                <img class="IconDefault" src="/images/locationIcon.png">
+                                <img class="IconHover" src="/images/rick.jpeg">
+                        </a>
+
+                    </nav>
+                </div>
+
+            </div>
+        </header>
+<!-- ==================== -->
+
+    <!-- BODY (PAGE) CONTAINER -->
+        <!-- body contents -->
+    <div id="bodyWrapper">
+        <div class="container">
+
+            <!-- LEFT SIDE CONTAINER -->
+            <div class="left-container">
+                <div class="navigation-shipprocess">
+                    <p id="cart-text">                         Cart       </p>
+                    <p class="arrow-icon">                     >          </p>
+                    <p class="current-section" id="info-text"> Information</p>
+                    <p class="arrow-icon">                     >          </p>
+                    <p id="shipping-text">                     Shipping   </p>
+                    <p class="arrow-icon">                     >          </p>
+                    <p id="payment-text">                      Payment    </p>
+                </div>
+
+                <!-- contact email section -->
+                <div class="user-email-box">
+                    <h2>Contact</h2> <br>
+                    <form>
+                        <input type="email" class="shippingInputs" placeholder="Email" inputmode="email">
+                    </form>
+
+                    <form> 
+                        <input type="checkbox" id="email-checkbox">
+                        <label for="email-checkbox">Email me with news and offers</label>
+                    </form>
+                </div>
+                
+                <!-- shipping address -->
+                 <div class="user-input-box">
+                    <h2>Shipping Address</h2>
+
+                    <form>
+                        <select class="shippingInputs" id="country">
+                            <option selected hidden>Country</option>
+                            <option>Philippines</option>
+                        </select>
+                    </form>
+
+                    <form>
+                        <!-- first name -->
+                        <input type="text"  class="shippingInputs" maxlength="25" placeholder="First Name">
+                        <!-- last name -->
+                        <input type="text"  class="shippingInputs" maxlength="20" placeholder="Last Name">
+                    </form>
+
+                    <!-- home address -->
+                     <input type="text" class="shippingInputs" placeholder="Home Address">
+
+                    <form>
+                        <!-- city -->
+                        <input type="text" class="shippingInputs" maxlength="20" placeholder="City">
+                        <!-- post/zip code -->
+                        <input type="text" class="shippingInputs" maxlength="10" placeholder="ZIP code" inputmode="numeric">
+                    </form>
+
+                    <!-- region -->
+                    <form>
+                        <select class="shippingInputs" id="region">
+                            <option selected hidden>Region</option>
+
+                            <optgroup>
+                            <option>Metro Manila</option>
+                            </optgroup>
+
+                            <optgroup label="Bicol">
+                                <option>Albay</option>
+                                <option>Camarines Norte</option>
+                                <option>Camarines Sur</option>
+                                <option>Catanduanes</option>
+                                <option>Sorsogon</option>
+                            </optgroup>
+
+                            <optgroup label="Calabarzon">
+                                <option>Batangas</option>
+                                <option>Cavite</option>
+                                <option>Laguna</option>
+                                <option>Rizal</option>
+                                <option>Quezon</option>
+                            </optgroup>
+
+                            <optgroup label="Central Luzon">
+                                <option>Aurora</option>
+                                <option>Bataan</option>
+                                <option>Bulacan</option>
+                                <option>Nueva Ecija</option>
+                                <option>Pampanga</option>
+                                <option>Tarlac</option>
+                                <option>Zambales</option>
+                            </optgroup>
+                        </select>
+                    </form>
+
+                    <!-- home address -->
+                     <input type="text" class="shippingInputs" placeholder="Phone number" maxlength="15" inputmode="tel">
+                 </div>
+
+                <div class="return-or-continue-section">
+                    <a href="/htmlPages/cart/cart.html">< Return to Cart</a>
+                    <a href="/htmlPages/cart/checkout-shipping.html">Continue to Shipping</a>
+                </div>
+            </div>
+
+            <!-- RIGHT SIDE CONTAINER -->
+            <div class="right-container">
+                <div class="fixed-box">
+                    <div class="product-rows-container">
+
+                        <!-- product 1 -->
+                        <div class="product-row">
+                            <img src="/images/rick.jpeg">
+
+                            <div class="product-details">
+                                <div class="item-desc-sec">
+                                    <p class="item-name">Rick Item #69</p>
+                                    <p class="item-amount">Qty: 1 item(s)</p>
+                                </div>
+
+                                <div class="item-price-sec">
+                                    <p class="item-price">&dollar; 999.99</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- product 1 -->
+                        <div class="product-row">
+                            <img src="/images/rick.jpeg">
+
+                            <div class="product-details">
+                                <div class="item-desc-sec">
+                                    <p class="item-name">Rick Item #69</p>
+                                    <p class="item-amount">Qty: 1 item(s)</p>
+                                </div>
+
+                                <div class="item-price-sec">
+                                    <p class="item-price">&dollar; 999.99</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- product 1 -->
+                        <div class="product-row">
+                            <img src="/images/rick.jpeg">
+
+                            <div class="product-details">
+                                <div class="item-desc-sec">
+                                    <p class="item-name">Rick Item #69</p>
+                                    <p class="item-amount">Qty: 1 item(s)</p>
+                                </div>
+
+                                <div class="item-price-sec">
+                                    <p class="item-price">&dollar; 999.99</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- product 1 -->
+                        <div class="product-row">
+                            <img src="/images/rick.jpeg">
+
+                            <div class="product-details">
+                                <div class="item-desc-sec">
+                                    <p class="item-name">Rick Item #69</p>
+                                    <p class="item-amount">Qty: 1 item(s)</p>
+                                </div>
+
+                                <div class="item-price-sec">
+                                    <p class="item-price">&dollar; 999.99</p>
+                                </div>
+                            </div>
+                        </div>
+                        <!-- product 1 -->
+                        <div class="product-row">
+                            <img src="/images/rick.jpeg">
+
+                            <div class="product-details">
+                                <div class="item-desc-sec">
+                                    <p class="item-name">Rick Item #69</p>
+                                    <p class="item-amount">Qty: 1 item(s)</p>
+                                </div>
+
+                                <div class="item-price-sec">
+                                    <p class="item-price">&dollar; 999.99</p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="discount-container">
+                        <input type="text" class="shippingInputs" id="discount-input" maxlength="20" placeholder="Discount code or gift card">
+                        <button class="shippingInputs" id="applyButton">Apply</button>
+                    </div>
+
+                    <div class="calculation-section">
+                        <div class="calc-rows">
+                            <p>Subtotal:</p>
+                            <p>&dollar; 999.99</p>
+                        </div>
+
+                        <div class="calc-rows">
+                            <p>Shipping:</p>
+                            <p>Calculated at next step</p>
+                        </div>
+
+                        <div class="calc-rows">
+                            <p>Discount</p>
+                            <p>- &dollar; 0.00</p>
+                        </div>
+
+                        <div class="calc-rows">
+                            <p class="total-text">Total</p>
+                            <p class="total-text">&dollar; 999.99</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+<!-- ==================== -->
+
+    <!-- FOOTER CONTAINER -->   
+        <footer id="footerBanner">
+            <h4>Designed By:</h4>
+            <div class="names">
+                <p>Releena Heather C. Escalante</p>
+                <p>&ensp; & &ensp;</p>
+                <p id="SecretName">Dexter Paul Anton M. Escanilla</p>
+            </div>
+            <p>BSIT - 12 M1</p>
+        </footer>
+    </div>
+    
+    <script src="/javascriptFunctions/hamburger.js"></script>
+    <script src="/javascriptFunctions/dropdown.js"></script>
+</body>
+</html>

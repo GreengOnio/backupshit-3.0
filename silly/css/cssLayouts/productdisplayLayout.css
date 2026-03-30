@@ -1,0 +1,125 @@
+/* grid body (contents) */
+* {
+    border: none;
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+#bodyWrapper {
+    display: grid;
+    grid-template-rows: 10vh 78vh 78vh 78vh;
+    grid-template-columns: 60vh 60vh 60vh;
+
+    grid-column: 2 / 3;
+    grid-row: 2;
+
+    height: fit-content;
+}
+
+.title-box {
+    display: flex;
+    justify-content: center;
+    grid-column: 1 / 5;
+    grid-row: 1;
+}
+
+/* product display boxes */
+.productBox {
+    padding: 2vh;
+
+    height: 100%;
+    width: 100%;
+
+    border: solid 1px rgb(43, 255, 0);
+}
+
+.item-info-container {
+    display: flex;
+    flex-direction: column;
+
+    height: 100%;
+    width: 100%;
+
+    border: solid 2px red;
+}
+/* ----------------------------------- */
+/* product details box + item name + item price + item color picker */
+.productDetails {
+    display: flex;
+    flex-direction: column;
+
+    gap: 1vh;
+    
+    padding: 2vh;
+        
+    border: solid 1px rgb(0, 17, 255);
+}
+
+.productName, .productPrice, .productColorSelect{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    font-size: 14px;
+
+    height: 100%;
+
+    border: solid 1px black;
+}
+
+.productName {
+    font-size: 18px;
+}
+
+.productColorSelect{
+    display: flex;
+    justify-content: center;
+    gap: 1vh;
+}
+
+.colorButtons {
+    height: 2vh;
+    width: 2vh;
+
+    border: solid 2px black;
+    border-radius: 50px;
+
+    background-color: orange;
+}
+/* ----------------------------------- */
+/* item displayed images */
+.productImageBox {
+    width: 100%;
+    height: 100%;
+}
+
+.productPlaceHolder {    
+    height: 100%;
+    width: 100%;
+}
+
+/* ----------------------------------- */
+/* HOVER BUTTONS TO HIGHLIGHT */
+
+.item-info-container:hover {
+    color: rgb(255, 125, 44);
+}
+
+.productImageBox, #notrickHover, #rickDefault{
+    display: block;
+}
+
+#notrickHover {
+    display: none;
+}
+
+.productImageBox:hover #notrickHover{
+    display: block;
+}
+
+.productImageBox:hover #rickDefault{
+    display: none;
+}

@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    position: relative;
+    justify-content: center;
+    padding-bottom: 0;
+    margin: 0;
+    height: fit-content;
+}
+
+#pageGrid {
+    display: grid;
+    grid-template-rows: 18vh auto 18vh;
+    grid-template-columns: 18vh auto 18vh;
+    height: 190vh;
+}
+/* ----------------------------------------------------------------- */
+/* BODY SECTION */
+
+#bodyWrapper {  
+    display: grid;
+    grid-template-rows: 70vh auto;
+    grid-template-columns: 25vh auto 25vh;
+
+    grid-column: 1 / 4;
+    grid-row: 2;
+
+    height: 100%;
+
+    border: solid 1px rgb(255, 65, 255);
+}
